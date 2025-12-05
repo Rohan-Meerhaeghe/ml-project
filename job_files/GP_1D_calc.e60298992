@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/kyukon/data/gent/courses/2025/mach_learn_C003758/members/vsc46773/ml-project/Gross_Pitaevskii_equation_1D.py", line 232, in <module>
+    image = image.reshape(fig.canvas.get_width_height()[::-1] + (3,))
+ValueError: cannot reshape array of size 1228800 into shape (480,640,3)
